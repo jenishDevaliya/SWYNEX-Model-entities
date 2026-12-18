@@ -1,0 +1,25 @@
+sku,name,quantity,warehouse,role
+SKU-001,Sample C,12,WH-B,requester
+SKU-002,Sample A,5,WH-A,agent
+SKU-003,Sample B,10,WH-A,agent
+SKU-004,Sample A,3,WH-A,requester
+SKU-005,Sample B,3,WH-B,owner
+SKU-006,Sample B,7,WH-A,requester
+SKU-007,Sample A,10,WH-A,requester
+SKU-008,Sample B,7,WH-B,agent
+SKU-001,Sample B,6,WH-A,owner
+SKU-002,Sample B,5,WH-A,owner
+SKU-003,Sample A,12,WH-A,requester
+SKU-004,Sample C,7,WH-B,agent
+SKU-005,Sample A,2,WH-B,agent
+SKU-006,Sample A,4,WH-B,agent
+SKU-007,Sample A,11,WH-A,owner
+SKU-008,Sample B,5,WH-A,owner
+SKU-001,Sample B,12,WH-A,agent
+SKU-002,Sample A,1,WH-A,requester
+SKU-003,Sample C,7,WH-A,owner
+SKU-004,Sample B,8,WH-A,agent
+SKU-005,Sample A,11,WH-B,owner
+SKU-006,Sample C,10,WH-A,requester
+SKU-007,Sample C,9,WH-B,requester
+SKU-008,Sample A,12,WH-A,owner

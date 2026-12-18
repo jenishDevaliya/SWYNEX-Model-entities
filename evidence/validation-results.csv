@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,24 supplied rows accepted; all required fields valid,24 rows read; header valid=True; invalid rows=0,PASS,validation-run.txt: T01
+T02,Missing or empty input,A record missing quantity is rejected,Rejected: quantity is required,PASS,validation-run.txt: T02
+T03,Constraint violation,Negative quantity is rejected,Rejected: quantity must be greater than or equal to 0,PASS,validation-run.txt: T03

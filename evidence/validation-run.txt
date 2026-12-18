@@ -1,0 +1,8 @@
+SWYNEX Task 1 validation harness
+Input: data\original\practice-data.csv
+Rows read: 24
+Headers: sku, name, quantity, warehouse, role
+T01: PASS | expected=24 supplied rows accepted; all required fields valid | observed=24 rows read; header valid=True; invalid rows=0
+T02: PASS | expected=A record missing quantity is rejected | observed=Rejected: quantity is required
+T03: PASS | expected=Negative quantity is rejected | observed=Rejected: quantity must be greater than or equal to 0
+Note: These are input-rule harness results, not Django ORM/database execution.
